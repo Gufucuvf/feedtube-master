@@ -60,11 +60,11 @@ const Home = () => {
 
       <footer className="text-center p-4 md:p-6 flex flex-col">
         <div>
-          <Link href={'https://github.com/Navoren'}><Button variant="ghost" className='m-3'><Github /></Button></Link>
-        <Link href={'https://twitter.com/nmntmr'}><Button variant="ghost" className='m-3'><Twitter /></Button></Link>
-          <Link href={'https://www.linkedin.com/in/navoren/'}><Button variant="ghost" className='m-3'><Linkedin /></Button></Link>
+          <Link href={'https://github.com/Gufucuvfn'}><Button variant="ghost" className='m-3'><Github /></Button></Link>
+        {/* <Link href={'https://twitter.com/nmntmr'}><Button variant="ghost" className='m-3'><Twitter /></Button></Link> */}
+          <Link href={'https://www.linkedin.com/in/aman-singh-72a4111b6//'}><Button variant="ghost" className='m-3'><Linkedin /></Button></Link>
         </div>
-        Made with ❤️ by @navoren
+        Made with ❤️ by @Aman
     </footer>
   </>
   )
