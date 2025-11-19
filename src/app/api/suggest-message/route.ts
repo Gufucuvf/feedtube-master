@@ -25,7 +25,7 @@ export async function POST(req: Request) {
     const prompt = `Generate three open-ended, engaging questions for an anonymous social messaging platform like Qooh.me. Each question must be under 20 words, formatted as a single string, separated by '||'. Focus on universal, friendly themes that encourage positive interaction, avoiding personal or sensitive topics. Example: 'What’s a hobby you’ve recently started?||If you could have dinner with any historical figure, who would it be?||What’s a simple thing that makes you happy?'. Ensure questions are unique, intriguing, and foster curiosity. Output only the questions in the specified format, no additional text. Request timestamp: ${timestamp}`;
 
     const result = await streamText({
-      model: groq('llama-3.3-70b-versatile'),
+      model: { ...(groq('llama-3.3-70b-versatile') as any), supportedUrls: ['https://api.groq.com/openai/v1'] },
       prompt,
       temperature: 0.9,
       maxOutputTokens: 100,
