@@ -33,13 +33,13 @@ export async function sendVerificationEmail(
         
         sendSmtpEmail.sender = { 
             name: "FeedTube Team", 
-            email: "amansingh.delhi2005@gmail.com" 
+            email: "231030190@juitsolan.in" 
         };
         sendSmtpEmail.to = [{ email, name: username }];
         sendSmtpEmail.subject = "Verification Code for FeedTube";
         sendSmtpEmail.htmlContent = htmlContent;
         sendSmtpEmail.replyTo = { 
-            email: "amansingh.delhi2005@gmail.com", 
+            email: "231030190@juitsolan.in", 
             name: "FeedTube Team" 
         };
 
@@ -66,7 +66,7 @@ export async function sendVerificationEmail(
             if (errorMessage.includes("sender") || errorMessage.includes("not authorized")) {
                 return {
                     success: false,
-                    message: "Sender email is not verified in Brevo. Please verify 'amansingh.delhi2005@gmail.com' in Brevo's Senders settings."
+                    message: "Sender email is not verified in Brevo. Please verify '231030190@juitsolan.in' in Brevo's Senders settings."
                 };
             }
             
